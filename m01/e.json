@@ -1,11 +1,146 @@
 {
-  "v": 1,
+  "v": 2,
   "events": [
     {
       "id": "ev_26_12",
-      "start": "2026-12-15",
+      "title": "Christmas Magic",
+      "start": "2026-12-07",
       "end": "2026-12-31",
-      "items": []
+      "cover": "e/26_12/101_t.webp",
+      "items": [
+        {
+          "id": "ev_26_12_101",
+          "title": "Cozy Fireplace & Stockings",
+          "f": "e/26_12/101.webp",
+          "t": "e/26_12/101_t.webp",
+          "g": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "id": "ev_26_12_102",
+          "title": "Christmas Market Stall",
+          "f": "e/26_12/102.webp",
+          "t": "e/26_12/102_t.webp",
+          "g": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "id": "ev_26_12_103",
+          "title": "Gingerbread House & Cookies",
+          "f": "e/26_12/103.webp",
+          "t": "e/26_12/103_t.webp",
+          "g": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "id": "ev_26_12_104",
+          "title": "Town Square Ice Rink",
+          "f": "e/26_12/104.webp",
+          "t": "e/26_12/104_t.webp",
+          "g": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "id": "ev_26_12_105",
+          "title": "Festive Red Vintage Tram",
+          "f": "e/26_12/105.webp",
+          "t": "e/26_12/105_t.webp",
+          "g": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "id": "ev_26_12_106",
+          "title": "Wooden Toy Workshop",
+          "f": "e/26_12/106.webp",
+          "t": "e/26_12/106_t.webp",
+          "g": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "id": "ev_26_12_107",
+          "title": "Snowy Mountain Express",
+          "f": "e/26_12/107.webp",
+          "t": "e/26_12/107_t.webp",
+          "g": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "id": "ev_26_12_108",
+          "title": "Holiday Brass Band",
+          "f": "e/26_12/108.webp",
+          "t": "e/26_12/108_t.webp",
+          "g": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "id": "ev_26_12_109",
+          "title": "Advent Wreath & Cocoa",
+          "f": "e/26_12/109.webp",
+          "t": "e/26_12/109_t.webp",
+          "g": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "id": "ev_26_12_110",
+          "title": "Snowy Coastal Lighthouse",
+          "f": "e/26_12/110.webp",
+          "t": "e/26_12/110_t.webp",
+          "g": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "id": "ev_26_12_111",
+          "title": "Festive Toy & Book Shop",
+          "f": "e/26_12/111.webp",
+          "t": "e/26_12/111_t.webp",
+          "g": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "id": "ev_26_12_112",
+          "title": "North Pole Post Office",
+          "f": "e/26_12/112.webp",
+          "t": "e/26_12/112_t.webp",
+          "g": [
+            3,
+            4,
+            5
+          ]
+        }
+      ]
     }
   ]
 }
